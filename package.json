@@ -40,7 +40,7 @@
     "@vue/compiler-sfc": "^3.5.48",
     "@vue/eslint-config-typescript": "^14.9.0",
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "typescript": "^6.0.0",
     "vite": "^8.4.6"
   }
